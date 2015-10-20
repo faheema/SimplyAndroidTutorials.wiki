@@ -75,14 +75,14 @@
     <strong>c. </strong>
     <strong>Install </strong>
   <p>
-    <strong> i.Latest SDK tools</strong>
-    <strong> ii. Platform tools</strong>
-    <strong> iii. SDK Build tools</strong>
-    <strong> iv. Select the Android 5.0.1(API 19) of any OS versions of your choice </strong>
-    <strong> v. SELECT: ● Intel x86 Atom System Image ● Google APIs (x86 System Image) </strong>
-    <strong> vi.Select in Exras: ● Android Support Repository ● Android Support Library</strong>
+    <h6> i.Latest SDK tools</strong><br>
+    <strong> ii. Platform tools</strong><br>
+    <strong> iii. SDK Build tools</strong><br>
+    <strong> iv. Select the Android 5.0.1(API 19) of any OS versions of your choice </strong><br>
+    <strong> v. SELECT: ● Intel x86 Atom System Image <br>● Google APIs (x86 System Image) <br>
+    <br>vi.Select in Exras: <br>● Android Support Repository <br>● Android Support Library</strong><br>
     <strong> <img border="0" width="322" height="232" src="https://github.com/faheema/images/blob/master/sdkmanager.png">
-    </strong>
+    </strong><br>
   </p>
   <p>
     <strong>4. </strong>
