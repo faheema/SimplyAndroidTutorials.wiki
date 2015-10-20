@@ -41,9 +41,9 @@
     <strong></strong>
   </p>
   <p align="right">
-    <img width="215" height="271" src="https://github.com/faheema/images/blob/master/windows_env2.png" align="left" hspace="9">
+    <img width="270" height="300" src="https://github.com/faheema/images/blob/master/windows_env2.png" align="left" hspace="9">
     <strong>
-        <img border="0" width="225" height="272" src="https://github.com/faheema/images/blob/master/windows_env3.png">
+        <img border="0" width="270" height="300" src="https://github.com/faheema/images/blob/master/windows_env3.png">
     </strong>
     <strong></strong>
   </p>
