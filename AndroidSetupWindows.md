@@ -74,9 +74,8 @@
   <p>
     <strong>c. </strong>
     <strong>Install </strong>
-  <p>
-    <h6> i.Latest SDK tools</strong><br>
-    <strong> ii. Platform tools</strong><br>
+  i.Latest SDK tools</strong><br>
+      ii. Platform tools<br>
     <strong> iii. SDK Build tools</strong><br>
     <strong> iv. Select the Android 5.0.1(API 19) of any OS versions of your choice </strong><br>
     <strong> v. SELECT: ● Intel x86 Atom System Image <br>● Google APIs (x86 System Image) <br>
