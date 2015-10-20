@@ -21,7 +21,7 @@ II.	Select System properties -> Advanced system settings -> Environment variable
 3.	Install Android Studio:
 a.	Navigate e Android developers site http://developer.android.com/index.html
 b.	Start SDKManager as shown below:
-<a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html"><img src="https://github.com/faheema/images/blob/master/downloadsdk.png" align="centre" height="150" width="200" ></a>
+<a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html"><img src="https://github.com/faheema/images/blob/master/downloadsdk.png" align="centre" height="100" width="300" ></a>
 c.	 
 d.	Install 
 i.	Latest SDK tools
