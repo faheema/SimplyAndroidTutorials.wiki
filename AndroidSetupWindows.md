@@ -4,7 +4,7 @@ Android Studio Setup in Windows
 First, check if you have the Java Developer Kit (JDK) version 6.0 or greater already installed.
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 <div>
-<a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html"><img src="https://github.com/faheema/images/blob/master/jdk_download.png" align="left" height="300" width="400" ></a>
+<a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html"><img src="https://github.com/faheema/images/blob/master/jdk_download.png" align="right" height="300" width="400" ></a>
 </div>
  
 2.	Set JAVA_HOME
