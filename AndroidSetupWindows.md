@@ -67,46 +67,22 @@
     <strong></strong>
   </p>
   <p>
-    <strong>c. </strong>
     <strong>
         <img border="0" width="257" height="67" src="https://github.com/faheema/images/blob/master/downloadsdk.png">
     </strong>
-    <strong></strong>
   </p>
   <p>
-    <strong>d. </strong>
+    <strong>c. </strong>
     <strong>Install </strong>
-  </p>
   <p>
-    <strong> i. </strong>
-    <strong>Latest SDK tools</strong>
-  </p>
-  <p>
-    <strong> ii. </strong>
-    <strong>Platform tools</strong>
-  </p>
-  <p>
-    <strong> iii. </strong>
-    <strong>SDK Build tools</strong>
-  </p>
-  <p>
-    <strong> iv. </strong>
-    <strong>Select the Android 5.0.1(API 19) of any OS versions of your choice </strong>
-  </p>
-  <p>
-    <strong> v. </strong>
-    <strong>SELECT: ● Intel x86 Atom System Image ● Google APIs (x86 System Image) </strong>
-  </p>
-  <p>
-    <strong> vi. </strong>
-    <strong>Select in Exras: ● Android Support Repository ● Android Support Library</strong>
-  </p>
-  <p>
-    <strong>e. </strong>
-    <strong>
-        <img border="0" width="322" height="232" src="https://github.com/faheema/images/blob/master/sdkmanager.png">
+    <strong> i.Latest SDK tools</strong>
+    <strong> ii. Platform tools</strong>
+    <strong> iii. SDK Build tools</strong>
+    <strong> iv. Select the Android 5.0.1(API 19) of any OS versions of your choice </strong>
+    <strong> v. SELECT: ● Intel x86 Atom System Image ● Google APIs (x86 System Image) </strong>
+    <strong> vi.Select in Exras: ● Android Support Repository ● Android Support Library</strong>
+    <strong> <img border="0" width="322" height="232" src="https://github.com/faheema/images/blob/master/sdkmanager.png">
     </strong>
-    <strong></strong>
   </p>
   <p>
     <strong>4. </strong>
