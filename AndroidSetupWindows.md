@@ -72,20 +72,18 @@
     </strong>
   </p>
   <p>
-    <strong>c. </strong>
-    <strong>Install </strong>
-  i.Latest SDK tools</strong><br>
-      ii. Platform tools<br>
-    <strong> iii. SDK Build tools</strong><br>
-    <strong> iv. Select the Android 5.0.1(API 19) of any OS versions of your choice </strong><br>
-    <strong> v. SELECT: ● Intel x86 Atom System Image <br>● Google APIs (x86 System Image) <br>
-    <br>vi.Select in Exras: <br>● Android Support Repository <br>● Android Support Library</strong><br>
-    <strong> <img border="0" width="322" height="232" src="https://github.com/faheema/images/blob/master/sdkmanager.png">
-    </strong><br>
+    <strong>c. Install </strong><br>
+    i.Latest SDK tools</strong><br>
+    ii. Platform tools<br>
+    iii. SDK Build tools</strong><br>
+    iv. Select the Android 5.0.1(API 19) of any OS versions of your choice<br>
+    v. SELECT: ● Intel x86 Atom System Image <br>● Google APIs (x86 System Image) <br>
+    <br>vi.Select in Exras: <br>● Android Support Repository <br>● Android Support Library<br>
+    <img border="0" width="322" height="232" src="https://github.com/faheema/images/blob/master/sdkmanager.png">
+    </strong>
   </p>
   <p>
-    <strong>4. </strong>
-    <strong>Now set up the ADB path in Environment variables</strong>
+  <strong>4. Now set up the ADB path in Environment variables</strong>
   </p>
   <p>
     <strong>a. </strong>
