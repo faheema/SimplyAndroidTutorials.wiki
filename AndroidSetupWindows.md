@@ -14,8 +14,8 @@ I.	Select Computer from your Start Menu or right click it on your desktop.
 </div>
 II.	Select System properties -> Advanced system settings -> Environment variables
 <div>
-<img src="https://github.com/faheema/images/blob/master/windows_env2.png" align="left" height="300" width="260" >
-<img src="https://github.com/faheema/images/blob/master/windows_env3.png" align="right" height="300" width="260" >
+<img src="https://github.com/faheema/images/blob/master/windows_env2.png" align="left" height="300" width="270" >
+<img src="https://github.com/faheema/images/blob/master/windows_env3.png" align="right" height="300" width="270" >
 </div>	 
  
 3.	Install Android Studio:
