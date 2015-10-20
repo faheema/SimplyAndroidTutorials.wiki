@@ -3,6 +3,8 @@ Android Studio Setup in Windows
 1.	Install Java:
 First, check if you have the Java Developer Kit (JDK) version 6.0 or greater already installed.
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+<a href="http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html"><img src="https://github.com/faheema/images/blob/master/layout1.png" align="center" height="300" width="300" ></a>
+
  
 2.	Set JAVA_HOME
 I.	Select Computer from your Start Menu or right click it on your desktop. 
